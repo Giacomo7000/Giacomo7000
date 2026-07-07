@@ -497,35 +497,6 @@ I build applied software, AI prototypes, automations, web tools, iOS interfaces,
 
 <div align="center">
 
-## GitHub Analytics
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Giacomo7000&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=C9D1D9&icon_color=8B5CF6&ring_color=A78BFA&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img width="49%" src="https://streak-stats.demolab.com?user=Giacomo7000&hide_border=true&background=0D1117&ring=8B5CF6&fire=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=9CA3AF" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="58%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giacomo7000&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=C9D1D9&langs_count=10" alt="Top Languages" />
-
-</div>
-
----
-
-<div align="center">
-
-## GitHub Trophies
-
-<br/>
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Giacomo7000&theme=radical&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7&title=Stars,Followers,Commits,Repositories,PullRequest,Issues,Reviews" alt="GitHub Trophies" />
-
-</div>
-
----
-
-<div align="center">
-
 ## Contribution Activity
 
 <br/>
