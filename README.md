@@ -509,22 +509,6 @@ I build applied software, AI prototypes, automations, web tools, iOS interfaces,
 
 <div align="center">
 
-## Contribution Snake
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Giacomo7000/Giacomo7000/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Giacomo7000/Giacomo7000/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Giacomo7000/Giacomo7000/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
 ## Current Focus
 
 </div>
