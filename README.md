@@ -83,12 +83,11 @@ My engineering profile is built around:
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,swift,erlang,java,cpp,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,swift,erlang,java,html,css&theme=dark" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=60A5FA" />
-<img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=818CF8" />
 <img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=FACC15" />
 <img src="https://img.shields.io/badge/Swift-111827?style=flat-square&logo=swift&logoColor=F97316" />
 <img src="https://img.shields.io/badge/Erlang-111827?style=flat-square&logo=erlang&logoColor=C084FC" />
@@ -98,35 +97,31 @@ My engineering profile is built around:
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,astro,html,css,tailwind,swift&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,astro,html,css,swift&theme=dark" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/Astro-111827?style=flat-square&logo=astro&logoColor=A78BFA" />
 <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react&logoColor=61DAFB" />
 <img src="https://img.shields.io/badge/SwiftUI-111827?style=flat-square&logo=swift&logoColor=F97316" />
-<img src="https://img.shields.io/badge/Responsive%20UI-111827?style=flat-square&logo=figma&logoColor=C084FC" />
 <img src="https://img.shields.io/badge/Product%20Design-111827?style=flat-square&logo=apple&logoColor=E5E7EB" />
 
 <br/><br/>
 
 ### Backend & Databases
 
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,mysql,sqlite,postgres,redis&theme=dark" />
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,mysql&theme=dark" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/FastAPI-111827?style=flat-square&logo=fastapi&logoColor=10B981" />
 <img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql&logoColor=60A5FA" />
-<img src="https://img.shields.io/badge/SQLite-111827?style=flat-square&logo=sqlite&logoColor=93C5FD" />
-<img src="https://img.shields.io/badge/TCP%20Sockets-111827?style=flat-square&logo=socketdotio&logoColor=A78BFA" />
-<img src="https://img.shields.io/badge/Data%20Pipelines-111827?style=flat-square&logo=apacheairflow&logoColor=C084FC" />
 
 <br/><br/>
 
 ### Cloud, DevOps & Tooling
 
-<img src="https://skillicons.dev/icons?i=aws,git,github,githubactions,docker,linux,vscode,vercel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=aws,git,github,docker,linux,vscode&theme=dark" />
 
 <br/><br/>
 
